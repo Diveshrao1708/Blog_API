@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "My First Post",
+    "content": "Hello, world!",
+    "author": "John Doe",
+    "createdAt": "2026-04-07T18:55:47.794Z",
+    "updatedAt": "2026-04-07T18:55:47.796Z"
+  },
+  {
+    "id": 3,
+    "title": "CHALO ",
+    "content": "Jai Hind!",
+    "author": "Anonymous",
+    "createdAt": "2026-04-07T18:57:36.536Z",
+    "updatedAt": "2026-04-07T18:58:47.095Z"
+  }
+]
